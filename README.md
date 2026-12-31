@@ -7,10 +7,6 @@
 
 岩を横にかわすか、木を跳び越えるか、雷の予告を見て加速で抜けるか。泳ぐ位置とタイミングを選びながら進みます。障害物に触れたら直近のチェックポイントから再挑戦できます。ゴールを通過した後も、進化した竜を操作できます。
 
-<!-- Images に通常の川と滝のスクリーンショットを追加し、ここに掲載します。 -->
-![遊泳](./Images/Gameplay.png) 
-![滝登り](./Images/Waterfall.png)
-
 **プレイ・動画**　（[プレイ（unityroom）](https://unityroom.com/games/koi)） · ([プレイ動画（YouTube）](https://www.youtube.com/watch?v=pPUJkIv2JJ8))
 <!-- 公開後に各サービス名にプレイページとプレイ動画のURLを設定します。 -->
 
